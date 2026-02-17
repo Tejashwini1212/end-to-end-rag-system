@@ -31,7 +31,6 @@ Steps I followed:
  1. Prerequisites
     - Git
     - Command line familiarity
- 2. Clone the Repository: `git clone https://github.com/NebeyouMusie/End-to-End-RAG-Project-using-ObjectBox-and-LangChain.git`
  3. Create and Activate Virtual Environment (Recommended)
     - `python -m venv venv`
     - `source venv/bin/activate`
