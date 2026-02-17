@@ -43,15 +43,6 @@ Steps I followed:
  9. As I have already embedded the documents you don't need to click on the `Embedd Documents` button/ But, if it's not working then you need to click on the `Embedd Documents` button and wait until the documnets are processed
  10. Enter your question from the PDFs found in the `us-census-data` directory
 
-## Collaboration
-- Collaborations are welcomed ❤️
 
-## Acknowledgments
- - I would like to thank [Krish Naik](https://www.youtube.com/@krishnaik06)
-   
-## Contact
- - LinkedIn: [Nebeyou Musie](https://www.linkedin.com/in/nebeyou-musie)
- - Gmail: nebeyoumusie@gmail.com
- - Telegram: [Nebeyou Musie](https://t.me/NebeyouMusie)
 
 
